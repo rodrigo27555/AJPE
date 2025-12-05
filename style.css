@@ -1,0 +1,166 @@
+body{
+    font-family: "Playfair Display", serif;
+}
+
+/* HEADER */
+header{
+    background-color: #004C9E;
+    padding: 20px 0;
+    position: relative;
+    text-align: center;
+}
+
+.logo{
+    width: 160px;
+}
+
+/* NAV DESKTOP */
+nav{
+    position: absolute;
+    top: 50%;
+    right: 20px;
+    transform: translateY(-50%);
+}
+
+nav li{
+    display: inline;
+    margin: 0 8px;
+}
+
+nav a{
+    text-transform: uppercase;
+    color: beige;
+    font-size: 22px;
+    font-weight: bolder;
+    text-decoration: none;
+}
+
+nav a:hover{
+    color: orange;
+    text-decoration: underline;
+}
+
+/* BANNER */
+.imagem{
+    width: 100%;
+    max-height: 600px;
+    object-fit: cover;
+}
+
+/* TEXTO COM IMAGEM FLOAT */
+.utensilios{
+    width: 150px;
+    float: left;
+    margin: 0 20px 20px 0;
+}
+
+.degrade{
+    background: linear-gradient(#FFFFFF, #004C9E);
+}
+
+.labubu{
+    text-align: center;
+    font-size: 40px;
+    margin-bottom: 20px;
+}
+
+.p1{
+    font-size: larger;
+}
+
+/* FOOTER */
+footer{
+    background-color: #004C9E;
+    padding: 40px 0;
+    text-align: center;
+    margin-top: 0;
+}
+
+.img{
+    width: 100px;
+}
+
+.copy{
+    color: greenyellow;
+    font-size: 13px;
+    margin-top: 20px;
+}
+
+/* ==========================================
+      RESPONSIVIDADE - CELULARES
+   ========================================== */
+
+@media (max-width: 768px){
+
+    header{
+        padding: 15px 0;
+    }
+
+    .logo{
+        width: 130px;
+    }
+
+    /* NAV vira layout vertical */
+    nav{
+        position: static;
+        transform: none;
+        margin-top: 10px;
+        text-align: center;
+    }
+
+    nav li{
+        display: block;
+        margin: 10px 0;
+    }
+
+    nav a{
+        font-size: 18px;
+    }
+
+    /* Banner mais leve */
+    .imagem{
+        max-height: 350px;
+    }
+
+    /* Float removido no mobile */
+    .utensilios{
+        float: none;
+        display: block;
+        margin: 0 auto 20px;
+        width: 180px;
+    }
+
+    .labubu{
+        font-size: 28px;
+    }
+
+    .p1{
+        font-size: 1rem;
+        text-align: center;
+        padding: 0 10px;
+    }
+}
+
+/* CELULARES MUITO PEQUENOS */
+@media (max-width: 480px){
+
+    nav a{
+        font-size: 16px;
+    }
+
+    .logo{
+        width: 115px;
+    }
+
+    .imagem{
+        max-height: 280px;
+    }
+
+    .utensilios{
+        width: 160px;
+    }
+
+    .labubu{
+        font-size: 24px;
+    }
+}
